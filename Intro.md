@@ -2,6 +2,7 @@
 
 ## Introduction
 Hi! I am Bishwadeep.
+![It's me](https://github.com/Bishwadeep-GC/Sample-Documents/blob/main/IMG_5970.jpg)
 
 A Technical writer by profession is showcasing some of the sample documents through Github.
 Let me share some of the documents type that i have created for different organisations. 
