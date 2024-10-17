@@ -18,7 +18,7 @@ Let me share some of the documents type that i have created for different organi
 | Architectural & Engineering Specifications | It is a technical document that provides detailed information about products. |
 
 You can reach out to me at
-[bishwadeepgc.official@gmail.com]
+[bishwadeepgc.official@gmail.com](mailto:bishwadeepgc.official@gmail.com)
 
 
 ### Thanks for visiting my page
