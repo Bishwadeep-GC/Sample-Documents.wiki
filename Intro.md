@@ -1,7 +1,9 @@
 # Welcome to my Sample Documents!
 
 ## Introduction
-I am Bishwadeep, a Technical writer by profession is showcasing some of the sample documents through Github.
+Hi! I am Bishwadeep.
+
+A Technical writer by profession is showcasing some of the sample documents through Github.
 Let me share some of the documents type that i have created for different organisations. 
 
 | Document Type | Description | 
@@ -19,5 +21,4 @@ You can reach out to me at
 [bishwadeepgc.official@gmail.com]
 
 
-
-### Thanks for visiting my page!
+### Thanks for visiting my page
